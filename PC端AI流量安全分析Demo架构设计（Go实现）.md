@@ -2,7 +2,7 @@
 # PC 端 AI 流量安全分析 Demo 架构设计（Go 实现）
 
 > **文档定位**
-> 本文描述**已经落地的实现**，不是规划草案。规划侧见 [PC端AI流量安全分析Demo规划（正向代理与OpenAI）](PC%E7%AB%AFAI%E6%B5%81%E9%87%8F%E5%AE%89%E5%85%A8%E5%88%86%E6%9E%90Demo%E8%A7%84%E5%88%92%EF%BC%88%E6%AD%A3%E5%90%91%E4%BB%A3%E7%90%86%E4%B8%8EOpenAI%EF%BC%89)，产品与市场侧见 [AI Agent安全网关产品分析（SMB视角）](AI%20Agent%E5%AE%89%E5%85%A8%E7%BD%91%E5%85%B3%E4%BA%A7%E5%93%81%E5%88%86%E6%9E%90%EF%BC%88SMB%E8%A7%86%E8%A7%92%EF%BC%89)。
+> 本文描述**已经落地的实现**，不是规划草案。规划侧见 [PC端AI流量安全分析Demo规划（正向代理与OpenAI）](PC%E7%AB%AFAI%E6%B5%81%E9%87%8F%E5%AE%89%E5%85%A8%E5%88%86%E6%9E%90Demo%E8%A7%84%E5%88%92%EF%BC%88%E6%AD%A3%E5%90%91%E4%BB%A3%E7%90%86%E4%B8%8EOpenAI%EF%BC%89)。
 > 代码位置：[yuylong/LensGate](https://github.com/yuylong/LensGate)
 
 ## 1. 目标与约束
